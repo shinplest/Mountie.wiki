@@ -1,4 +1,4 @@
-# **Mountain + Bestie = Mountie **
+**# Mountain + Bestie = Mountie **
 
 # Your Best friend when you hike. 
 
@@ -11,7 +11,7 @@
 - Give information about trains(ex, level of difficulty, altitude)
 
 
-## # Progress
+## Progress
 - Splash Activity
 - Tab bar with viewpager
 - Navermap sdk
