@@ -1,6 +1,5 @@
-**# Mountain + Bestie = Mountie **
-
-# Your Best friend when you hike. 
+# Mountain + Bestie = Mountie 
+## Your Best friend when you hike. 
 
 
 
