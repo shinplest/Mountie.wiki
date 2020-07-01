@@ -80,20 +80,9 @@ Gson Libaray use in data parsing from the **raw json data to java class.**
 Draw LineChart using MPAndroidChart library ( https://github.com/PhilJay/MPAndroidChart )
 
 ## Team Member
-신재형
-https://github.com/shinplest
-
-유희진
-https://github.com/Huijiny
-
-정수경
-https://github.com/JeongSuKyoung
-
-전수환
-https://github.com/JeonSuHwan
 
 |   |신재형|유희진|정수경|전수환|
-|---|---|---|---|---|
+|:---:|:---:|:---:|:---:|:---:|
 |Student ID|201634943|201632216|201835522|201835519|
 |E-mail|shinplest@gmail.com|jiin20803@gmail.com|jsk_1025@naver.com|jsuhwan34@gmail.com|
 |Github address|https://github.com/shinplest|https://github.com/Huijiny|https://github.com/JeongSuKyoung|https://github.com/JeonSuHwan|
