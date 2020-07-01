@@ -21,3 +21,12 @@ https://www.youtube.com/watch?v=F67EdiM2oRQ
 - Search activity to search mountain with recycler view
 - Record fragment to save hiking data
 
+## Team Member
+신재형
+
+유희진
+
+정수경
+
+전수환
+
