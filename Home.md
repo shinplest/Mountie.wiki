@@ -30,7 +30,12 @@
 - Convert Json data to use
 - Draw all trails on the map
 - Search activity to search mountain with recycler view
+  Store mountain's information (name, latitude and longitude) with arraylist and show mountain's name with recycler view
+  You can search mountain by name and when you click the mountain's name, map goes to that mountain
 - Record fragment to save hiking data
+- Dashboard fragment to show statistical graph
+  You can see how many hours you climbed by text and how many time you climbed by graph
+  We get data which is stored in shared preference and calculate it to show you 
 
 ## Technology
 - Retrofit2 for Https network
