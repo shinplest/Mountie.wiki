@@ -1,10 +1,9 @@
-# Mountain + Bestie = Mountie 
-
-***
+# Mountain + Bestie = Mountie
+ 
 
 ## Your Best friend when you hike. 
-**Do you wanna hike?**
-**Be with me!!**
+`Do you wanna hike?`
+`Be with me!!`
 ## Description
 
 
