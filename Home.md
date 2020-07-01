@@ -73,7 +73,7 @@ Use NaverMap on **Map** and **Navigation** View. The reason is the latest update
 Gson Libaray use in data parsing from the **raw json data to java class.**
 
 * `LineChart`
-
+Draw LineChart using MPAndroidChart library ( https://github.com/PhilJay/MPAndroidChart )
 
 ## Team Member
 신재형
