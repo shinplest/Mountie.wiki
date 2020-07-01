@@ -2,7 +2,7 @@
 ## Your Best friend when you hike. 
 
 ## Demo Video
-[![Video Label](http://img.youtube.com/vi/F67EdiM2oRQ/0.jpg)](https://www.youtube.com/watch?v=F67EdiM2oRQ)
+[![Video Label](http://img.youtube.com/vi/F67EdiM2oRQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=F67EdiM2oRQ)
 
 ## Key features
 - Show all trails in Korea
