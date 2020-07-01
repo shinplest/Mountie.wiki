@@ -1,4 +1,7 @@
 # Mountain + Bestie = Mountie 
+
+***
+
 ## Your Best friend when you hike. 
 **Do you wanna hike?**
 **Be with me!!**
@@ -56,10 +59,22 @@ Our application is for beginner of hiking.
   * We get data which is stored in shared preference and calculate it to show you 
 
 ## Technology
-- Retrofit2 for Https network
-- MVP pattern
-- NaverMap open API
-- Gson to parse Json
+* `Retrofit2` 
+Implement Data Model and get **network interaction** with this great Library.
+I bet it save our life
+
+* `MVP pattern`
+We try to use **MVP design pattern** for being easy to read code and make a clean code.
+Would be good habit in development
+
+* `NaverMap open API`
+Use NaverMap on **Map** and **Navigation** View. The reason is the latest updated map API and the UI would be familiar with us 
+
+* `Gson`
+Gson Libaray use in data parsing from the **raw json data to java class.**
+
+* `LineChart`
+
 
 ## Team Member
 신재형
