@@ -1,6 +1,10 @@
 # Mountain + Bestie = Mountie 
 ## Your Best friend when you hike. 
 
+## Demo Images
+[[https://github.com/shinplest/Mountie/blob/master/readme_img/wiki1.PNG|alt=octocat]]
+
+
 ## Demo Video
 [![Video Label](http://img.youtube.com/vi/F67EdiM2oRQ/0.jpg)](https://www.youtube.com/watch?v=F67EdiM2oRQ)
 
