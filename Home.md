@@ -1,5 +1,21 @@
 # Mountain + Bestie = Mountie 
 ## Your Best friend when you hike. 
+**Do you wanna hike?**
+**Be with me!!**
+## Description
+
+
+Our application is for beginner of hiking. 
+
+4 Main Functions here.
+
+1. **Map**: You can show the hiking trail on the map where you want, and click on the hiking trail to reveal brief information of the hiking trail.
+
+1. **Navigation**: Click on the hiking trail to start the navigation function. If you follow the road, you can check how far you are. Because the whole road is gray and the road to go is mint.
+
+1. **Record**: After climbing, his mountain climbing record will remain in the record view, and he used the Shared Preference to keep the record intact even when the app was closed.
+
+1. **Dashboard**: If the data is stacked on the record, wouldn't it be possible to make a dashboard with that record? You can see the total amount of time you spent climbing mountains and the number of hiking trails you have been hiking every week.
 
 ## Demo Images
 
@@ -14,6 +30,8 @@
 
 ## Demo Video
 [![Video Label](http://img.youtube.com/vi/F67EdiM2oRQ/0.jpg)](https://www.youtube.com/watch?v=F67EdiM2oRQ)
+
+
 
 ## Key features
 - Show all trails in Korea
