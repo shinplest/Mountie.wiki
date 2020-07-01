@@ -29,7 +29,7 @@ Our application is for beginner of hiking.
 
 
 ## Demo Video
-[![Video Label](http://img.youtube.com/vi/F67EdiM2oRQ/0.jpg)](https://www.youtube.com/watch?v=F67EdiM2oRQ)
+[![Video Label](http://img.youtube.com/vi/F67EdiM2oRQ/0.jpg)](https://www.youtube.com/watch?v=F67EdiM2oRQ)]
 
 
 
