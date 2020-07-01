@@ -23,10 +23,13 @@ https://www.youtube.com/watch?v=F67EdiM2oRQ
 
 ## Team Member
 신재형
+https://github.com/shinplest
 
 유희진
+https://github.com/Huijiny
 
 정수경
+https://github.com/JeongSuKyoung
 
 전수환
-
+https://github.com/JeonSuHwan
