@@ -21,6 +21,12 @@
 - Search activity to search mountain with recycler view
 - Record fragment to save hiking data
 
+## Technology
+- Retrofit2 for Https network
+- MVP pattern
+- NaverMap open API
+- Gson to parse Json
+
 ## Team Member
 신재형
 https://github.com/shinplest
